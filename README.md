@@ -22,6 +22,7 @@ I work on backend APIs and layered systems, and I'm actively exploring advanced 
 
 ## 📌 Selected projects
 
+- **[NetworkChat — LAN Messenger](https://github.com/Mrjackabasi/NetworkChat-LAN-Messenger)** — Network chat application built from scratch with Socket Programming in .NET: TCP server/client, async multi-client handling, and a custom message protocol.
 - **E-Commerce API** — Team project: product management, shopping cart, and inventory rules for an online store backend.
 - **Team Management** — Team and task management system.
 - **[Ticket Management System](https://github.com/Mrjackabasi/SystemTiketManagment)** — Support ticket management system in C#.
